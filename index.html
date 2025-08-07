@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Axzora - Goa's Ultimate Guide: Beer Prices, Events, Parties, and Jobs!">
+  <title>Axzora - Goa's Ultimate Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-logo"><h1><a href="index.html" class="navbar-home-link">Axzora</a></h1></div>
+    <ul class="navbar-links">
+      <li><a class="nav-btn" href="beer.html">Beer Prices</a></li>
+      <li><a class="nav-btn" href="events.html">Events</a></li>
+      <li><a class="nav-btn" href="parties.html">Parties</a></li>
+      <li><a class="nav-btn" href="hotels.html">Hotels</a></li>
+      <li><a class="nav-btn" href="jobs.html">Jobs</a></li>
+    </ul>
+  </nav>
+  <main id="main-content">
+    <div class="sections">
+      <!-- Beer Prices Section -->
+      <section class="section beer-section" id="beer-section">
+        <div class="section-icon">🍺</div>
+        <div class="section-title">Goa Beer Prices</div>
+        <button class="explore-btn" id="beer-explore-btn">Explore</button>
+      </section>
+      <!-- Goa Events Section -->
+      <section class="section" id="events-section">
+        <div class="section-icon">🎊</div>
+        <div class="section-title">Upcoming Goa Events</div>
+        <button class="explore-btn" onclick="window.location.href='events.html'">Explore</button>
+      </section>
+      <!-- Goa Parties Section -->
+      <section class="section" id="parties-section">
+        <div class="section-icon">🎵</div>
+        <div class="section-title">Goa Parties</div>
+        <button class="explore-btn" onclick="window.location.href='parties.html'">Explore</button>
+      </section>
+      <!-- Jobs Section -->
+      <section class="section" id="jobs-section">
+        <div class="section-icon">💼</div>
+        <div class="section-title">Explore Jobs</div>
+        <button class="explore-btn" onclick="window.location.href='jobs.html'">Explore</button>
+      </section>
+      <!-- Hotels Section -->
+      <section class="section" id="hotels-section">
+        <div class="section-icon">🏨</div>
+        <div class="section-title">Goa Hotels</div>
+        <button class="explore-btn" onclick="window.location.href='hotels.html'" id="hotels-explore-btn">Explore</button>
+      </section>
+      <!-- Govt Tenders Section -->
+      <section class="section" id="tenders-section">
+        <div class="section-icon">📑</div>
+        <div class="section-title">Govt Tenders</div>
+        <button class="explore-btn" onclick="window.location.href='tenders.html'" id="tenders-explore-btn">Explore</button>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-content">
+      <span>&copy; 2025 Axzora. Goa's Ultimate Guide.</span>
+    </div>
+  </footer>
+  
+  <script src="bubbles.js"></script>
+  <script src="darkmode.js"></script>
+  <script>
+    // Restore default Beer navigation (no transition)
+    document.addEventListener('DOMContentLoaded', function() {
+      const btn = document.getElementById('beer-explore-btn');
+      const navLinks = document.querySelectorAll('.nav-btn[href="beer.html"]');
+      function handleBeerNav(e) {
+        // No fade, just go
+        window.location.href = 'beer.html';
+      }
+      if(btn) btn.addEventListener('click', handleBeerNav);
+      navLinks.forEach(link => link.addEventListener('click', handleBeerNav));
+    });
+  </script>
+</body>
+</html>
